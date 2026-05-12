@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Easy Dental | Top-Rated Dental Clinic in Salmiya, Kuwait</title>
+    <meta name="description" content="Easy Dental in Salmiya, Kuwait offers top-tier dental care. Book your appointment today with our expert doctors. Rated 4.8 stars by 299 patients.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: {
+                            50: '#f0fdfa',
+                            100: '#ccfbf1',
+                            500: '#14b8a6',
+                            600: '#0d9488',
+                            700: '#0f766e',
+                            800: '#115e59',
+                            900: '#134e4a',
+                        },
+                        accent: {
+                            500: '#f59e0b',
+                            600: '#d97706',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom styles for smooth appearance */
+        body { font-family: 'Inter', sans-serif; }
+        .hero-bg {
+            background-image: linear-gradient(rgba(15, 118, 110, 0.85), rgba(19, 78, 74, 0.95)), url('https://images.unsplash.com/photo-1606811841689-23dfddce3e95?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased selection:bg-primary-500 selection:text-white">
+
+    <!-- Top Bar -->
+    <div class="bg-primary-900 text-white py-2 text-sm hidden md:block">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
+            <div class="flex items-center space-x-6">
+                <span><i class="fa-solid fa-location-dot text-primary-500 mr-2"></i> Arabian Gulf St, Salmiya, Kuwait</span>
+                <span><i class="fa-solid fa-clock text-primary-500 mr-2"></i> Opens 10:00 AM</span>
+            </div>
+            <div class="flex items-center space-x-2">
+                <span class="text-yellow-400"><i class="fa-solid fa-star"></i> 4.8/5</span>
+                <span class="text-gray-300">(299 Google Reviews)</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#" class="flex items-center gap-2">
+                        <div class="w-10 h-10 bg-primary-100 rounded-lg flex items-center justify-center text-primary-600">
+                            <i class="fa-solid fa-tooth text-2xl"></i>
+                        </div>
+                        <span class="font-bold text-2xl text-gray-900 tracking-tight">Easy<span class="text-primary-600">Dental</span></span>
+                    </a>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <nav class="hidden md:flex space-x-8 items-center">
+                    <a href="#services" class="text-gray-600 hover:text-primary-600 font-medium transition-colors">Services</a>
+                    <a href="#why-us" class="text-gray-600 hover:text-primary-600 font-medium transition-colors">Why Us</a>
+                    <a href="#reviews" class="text-gray-600 hover:text-primary-600 font-medium transition-colors">Reviews</a>
+                    <div class="flex flex-col items-end">
+                        <span class="text-xs text-gray-500 font-medium uppercase tracking-wider">Call for Appointments</span>
+                        <a href="tel:+96522210222" class="text-lg font-bold text-gray-900 hover:text-primary-600 flex items-center gap-2">
+                            <i class="fa-solid fa-phone text-primary-500"></i> +965 2221 0222
+                        </a>
+                    </div>
+                    <a href="#booking-form" class="bg-accent-500 hover:bg-accent-600 text-white px-6 py-3 rounded-full font-semibold shadow-lg shadow-accent-500/30 transition-all transform hover:-translate-y-0.5">
+                        Book Now
+                    </a>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <a href="tel:+96522210222" class="mr-4 text-primary-600 bg-primary-50 p-2 rounded-full">
+                        <i class="fa-solid fa-phone"></i>
+                    </a>
+                    <button class="text-gray-600 hover:text-gray-900 focus:outline-none" aria-label="Toggle Menu">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-bg relative pt-16 pb-24 lg:pt-24 lg:pb-32 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Hero Content -->
+                <div class="lg:col-span-7 text-white">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 border border-white/20 backdrop-blur-sm mb-6">
+                        <div class="flex text-yellow-400 text-sm">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <span class="text-sm font-medium text-white">4.8/5 from 299+ Happy Patients</span>
+                    </div>
+                    
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight mb-6 leading-tight">
+                        A Beautiful Smile <br/>
+                        <span class="text-primary-100">Starts With Easy Dental.</span>
+                    </h1>
+                    
+                    <p class="text-lg md:text-xl text-gray-200 mb-8 max-w-2xl leading-relaxed">
+                        Experience world-class dental care in the heart of Salmiya. From routine check-ups to expert orthodontics and fittings, our meticulous doctors ensure your comfort at every step.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <div class="flex items-center gap-3 bg-white/10 backdrop-blur-sm p-4 rounded-xl border border-white/10">
+                            <i class="fa-solid fa-user-doctor text-3xl text-primary-100"></i>
+                            <div>
+                                <p class="font-bold text-white">Expert Team</p>
+                                <p class="text-sm text-gray-300">Dr. Akrama, Dr. Asmaa & more</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3 bg-white/10 backdrop-blur-sm p-4 rounded-xl border border-white/10">
+                            <i class="fa-solid fa-tag text-3xl text-primary-100"></i>
+                            <div>
+                                <p class="font-bold text-white">Affordable Prices</p>
+                                <p class="text-sm text-gray-300">High quality, fair costs</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Booking Form -->
+                <div class="lg:col-span-5">
+                    <div id="booking-container" class="glass-panel p-8 rounded-2xl shadow-2xl relative">
+                        <div class="absolute -top-4 -right-4 bg-accent-500 text-white text-sm font-bold px-4 py-1 rounded-full shadow-lg transform rotate-3">
+                            Fast Booking
+                        </div>
+                        <h2 class="text-2xl font-bold text-gray-900 mb-2">Request an Appointment</h2>
+                        <p class="text-gray-600 mb-6 text-sm">Fill out the form below and our friendly reception team will call you back to confirm your time.</p>
+                        
+                        <form id="lead-form" class="space-y-4">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Full Name</label>
+                                <input type="text" id="name" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-primary-500 focus:border-primary-500 transition-colors" placeholder="e.g. Hamani Naser">
+                            </div>
+                            
+                            <div>
+                                <label for="phone" class="block text-sm font-medium text-gray-700 mb-1">Phone Number</label>
+                                <input type="tel" id="phone" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-primary-500 focus:border-primary-500 transition-colors" placeholder="+965 ...">
+                            </div>
+
+                            <div>
+                                <label for="service" class="block text-sm font-medium text-gray-700 mb-1">Service Needed</label>
+                                <select id="service" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-primary-500 focus:border-primary-500 transition-colors bg-white">
+                                    <option value="">Select a service...</option>
+                                    <option value="general">General Checkup / Cleaning</option>
+                                    <option value="orthodontics">Orthodontics (Braces)</option>
+                                    <option value="prosthodontics">Fittings / Prosthodontics</option>
+                                    <option value="cosmetic">Cosmetic Dentistry</option>
+                                    <option value="other">Other / Not Sure</option>
+                                </select>
+                            </div>
+
+                            <button type="submit" class="w-full bg-primary-600 hover:bg-primary-700 text-white font-bold text-lg py-4 rounded-xl shadow-lg shadow-primary-500/30 transition-all transform hover:-translate-y-0.5 mt-2">
+                                Request Appointment
+                            </button>
+                            
+                            <p class="text-xs text-center text-gray-500 mt-4">
+                                <i class="fa-solid fa-lock mr-1"></i> Your information is secure.
+                            </p>
+                        </form>
+
+                        <!-- Success Message (Hidden by default) -->
+                        <div id="success-message" class="hidden text-center py-8 animate-fade-in">
+                            <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <i class="fa-solid fa-check text-2xl text-green-500"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Request Received!</h3>
+                            <p class="text-gray-600">Thank you! Our reception team will call you shortly to confirm your appointment time.</p>
+                            <button onclick="resetForm()" class="mt-6 text-primary-600 font-medium hover:underline">Book another</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Badges Section -->
+    <section class="bg-white py-8 border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center divide-x divide-gray-100">
+                <div class="px-4">
+                    <div class="text-3xl font-bold text-gray-900 mb-1">4.8<span class="text-xl text-yellow-400 ml-1"><i class="fa-solid fa-star"></i></span></div>
+                    <div class="text-sm text-gray-500 font-medium">From 299 Google Reviews</div>
+                </div>
+                <div class="px-4">
+                    <div class="text-3xl font-bold text-gray-900 mb-1">10<span class="text-primary-600 text-xl">AM</span></div>
+                    <div class="text-sm text-gray-500 font-medium">Open Daily (Except Fri)</div>
+                </div>
+                <div class="px-4">
+                    <div class="text-3xl font-bold text-gray-900 mb-1"><i class="fa-solid fa-shield-halved text-primary-500"></i></div>
+                    <div class="text-sm text-gray-500 font-medium">Meticulous Hygiene</div>
+                </div>
+                <div class="px-4">
+                    <div class="text-3xl font-bold text-gray-900 mb-1"><i class="fa-solid fa-wallet text-primary-500"></i></div>
+                    <div class="text-sm text-gray-500 font-medium">Affordable Pricing</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Services Section -->
+    <section id="services" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-primary-600 font-bold tracking-wider uppercase text-sm">What We Do</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 mt-2 mb-4">Comprehensive Dental Care</h2>
+                <p class="text-lg text-gray-600">From highly specialized treatments to routine checkups, our expert doctors provide top-tier care using the latest technology.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white rounded-2xl p-8 shadow-sm hover:shadow-xl transition-shadow border border-gray-100 group">
+                    <div class="w-14 h-14 bg-primary-50 rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary-500 transition-colors">
+                        <i class="fa-solid fa-tooth text-2xl text-primary-600 group-hover:text-white transition-colors"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">General Dentistry</h3>
+                    <p class="text-gray-600 mb-4 text-sm leading-relaxed">Routine cleanings, fillings, and preventive care. Dr. Asmaa and our team ensure a painless, comfortable experience.</p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-white rounded-2xl p-8 shadow-sm hover:shadow-xl transition-shadow border border-gray-100 group">
+                    <div class="w-14 h-14 bg-primary-50 rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary-500 transition-colors">
+                        <i class="fa-solid fa-teeth-open text-2xl text-primary-600 group-hover:text-white transition-colors"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Orthodontics</h3>
+                    <p class="text-gray-600 mb-4 text-sm leading-relaxed">Straighten your smile with modern braces and aligners. Precision planning for perfect alignment and bite correction.</p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-white rounded-2xl p-8 shadow-sm hover:shadow-xl transition-shadow border border-gray-100 group relative overflow-hidden">
+                    <div class="absolute top-0 right-0 bg-yellow-100 text-yellow-800 text-xs font-bold px-3 py-1 rounded-bl-lg">Highly Rated</div>
+                    <div class="w-14 h-14 bg-primary-50 rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary-500 transition-colors">
+                        <i class="fa-solid fa-crown text-2xl text-primary-600 group-hover:text-white transition-colors"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Fittings & Implants</h3>
+                    <p class="text-gray-600 mb-4 text-sm leading-relaxed">Expert restorative work including crowns, bridges, and precise fittings. Praised by patients for meticulous attention to detail.</p>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-white rounded-2xl p-8 shadow-sm hover:shadow-xl transition-shadow border border-gray-100 group">
+                    <div class="w-14 h-14 bg-primary-50 rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary-500 transition-colors">
+                        <i class="fa-solid fa-wand-magic-sparkles text-2xl text-primary-600 group-hover:text-white transition-colors"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Cosmetic Dentistry</h3>
+                    <p class="text-gray-600 mb-4 text-sm leading-relaxed">Transform your smile with professional whitening, veneers, and aesthetic enhancements tailored to you.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us Section -->
+    <section id="why-us" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <!-- Image Side -->
+                <div class="w-full lg:w-1/2 relative">
+                    <div class="relative rounded-2xl overflow-hidden shadow-2xl">
+                        <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Clean and modern dental clinic" class="w-full h-auto object-cover">
+                        <!-- Floating badge -->
+                        <div class="absolute -bottom-6 -right-6 bg-white p-4 rounded-xl shadow-xl border border-gray-100 hidden md:flex items-center gap-4">
+                            <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center">
+                                <i class="fa-solid fa-check text-green-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold text-gray-900">Extremely Clean</p>
+                                <p class="text-xs text-gray-500">Patient verified</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Content Side -->
+                <div class="w-full lg:w-1/2">
+                    <span class="text-primary-600 font-bold tracking-wider uppercase text-sm">Why Choose Easy Dental?</span>
+                    <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 mt-2 mb-6">Built on Professionalism, Hygiene, and Patient Care.</h2>
+                    <p class="text-lg text-gray-600 mb-8">
+                        We don't just say we're good; our patients say it for us. With an average rating of 4.8 stars from nearly 300 reviews, we've established ourselves as Salmiya's trusted dental partner.
+                    </p>
+
+                    <div class="space-y-6">
+                        <!-- Feature 1 -->
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0 w-12 h-12 bg-primary-50 rounded-full flex items-center justify-center mt-1">
+                                <i class="fa-solid fa-stethoscope text-primary-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold text-gray-900 mb-1">Meticulous & Patient Doctors</h4>
+                                <p class="text-gray-600 text-sm">Our doctors, including Dr. Ahmed Urabi, Dr. Asmaa, Dr. Akrama, and Dr. Shadi, are known for being highly detail-oriented and patient during procedures.</p>
+                            </div>
+                        </div>
+
+                        <!-- Feature 2 -->
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0 w-12 h-12 bg-primary-50 rounded-full flex items-center justify-center mt-1">
+                                <i class="fa-solid fa-money-bill-wave text-primary-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold text-gray-900 mb-1">Very Affordable Pricing</h4>
+                                <p class="text-gray-600 text-sm">Premium care shouldn't break the bank. Our patients frequently highlight our fair and highly appropriate pricing structures.</p>
+                            </div>
+                        </div>
+
+                        <!-- Feature 3 -->
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0 w-12 h-12 bg-primary-50 rounded-full flex items-center justify-center mt-1">
+                                <i class="fa-solid fa-face-smile text-primary-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold text-gray-900 mb-1">Exceptional Reception & Cleanliness</h4>
+                                <p class="text-gray-600 text-sm">From the moment you walk in, experience polite reception and a clinic that prioritizes top-tier hygiene and organization.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="py-20 bg-primary-900 text-white relative overflow-hidden">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 opacity-10 pointer-events-none">
+            <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <pattern id="dental-pattern" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+                        <path d="M20 0L40 20L20 40L0 20L20 0Z" fill="currentColor"/>
+                    </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#dental-pattern)"/>
+            </svg>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-extrabold mt-2 mb-4">What Our Patients Say</h2>
+                <div class="flex items-center justify-center gap-2 text-2xl text-yellow-400 mb-4">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="text-lg text-primary-100">Read real experiences from our 299+ reviews.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Review 1 -->
+                <div class="bg-white text-gray-800 p-8 rounded-2xl shadow-xl flex flex-col justify-between transform hover:-translate-y-1 transition-transform duration-300">
+                    <div>
+                        <div class="flex text-yellow-400 text-sm mb-4">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-gray-600 mb-6 italic leading-relaxed">
+                            "Frankly, an excellent clinic and the prices are very reasonable. The staff and doctors at the Salmiya branch are highly professional. Thank you Easy Dental, a wonderful experience."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 bg-primary-100 rounded-full flex items-center justify-center font-bold text-primary-700">AM</div>
+                        <div>
+                            <h5 class="font-bold text-gray-900">AbdulNasser M.</h5>
+                            <p class="text-xs text-gray-500">Google Review</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="bg-white text-gray-800 p-8 rounded-2xl shadow-xl flex flex-col justify-between transform hover:-translate-y-1 transition-transform duration-300">
+                    <div>
+                        <div class="flex text-yellow-400 text-sm mb-4">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-gray-600 mb-6 italic leading-relaxed">
+                            "Dr. Ahmed Urabi's work is excellent in fittings, very meticulous, patient, and pays attention to the smallest details. The result was wonderful and I recommend him with full confidence."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 bg-primary-100 rounded-full flex items-center justify-center font-bold text-primary-700">HN</div>
+                        <div>
+                            <h5 class="font-bold text-gray-900">Hamani Naser</h5>
+                            <p class="text-xs text-gray-500">Google Review</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="bg-white text-gray-800 p-8 rounded-2xl shadow-xl flex flex-col justify-between transform hover:-translate-y-1 transition-transform duration-300">
+                    <div>
+                        <div class="flex text-yellow-400 text-sm mb-4">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-gray-600 mb-6 italic leading-relaxed">
+                            "A very beautiful visit. The reception is extremely polite, the clinic is incredibly clean and organized. Dr. Asmaa is very clever and I recommend her to any patient."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 bg-primary-100 rounded-full flex items-center justify-center font-bold text-primary-700">MA</div>
+                        <div>
+                            <h5 class="font-bold text-gray-900">Mohamed Ali</h5>
+                            <p class="text-xs text-gray-500">Google Review</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-10">
+                <a href="https://www.google.com/search?q=Easy+Dental+Salmiya+Kuwait" target="_blank" class="inline-flex items-center gap-2 text-white font-medium hover:text-accent-500 transition-colors">
+                    Read all 299 reviews on Google <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="py-24 bg-white relative overflow-hidden">
+        <div class="absolute inset-0 bg-primary-50 transform -skew-y-3 z-0 origin-top-left"></div>
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <h2 class="text-4xl md:text-5xl font-extrabold text-gray-900 mb-6">Ready for a Healthier Smile?</h2>
+            <p class="text-xl text-gray-600 mb-10">
+                Join hundreds of satisfied patients. Book your appointment with our expert doctors in Salmiya today.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                <a href="#booking-form" class="w-full sm:w-auto bg-primary-600 hover:bg-primary-700 text-white font-bold text-lg px-8 py-4 rounded-xl shadow-lg shadow-primary-500/30 transition-all transform hover:-translate-y-0.5">
+                    Book Online Now
+                </a>
+                <span class="text-gray-500 font-medium">or</span>
+                <a href="tel:+96522210222" class="w-full sm:w-auto bg-white border-2 border-primary-600 text-primary-600 hover:bg-primary-50 font-bold text-lg px-8 py-4 rounded-xl shadow-sm transition-all flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-phone"></i> Call +965 2221 0222
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+                
+                <!-- Brand & Address -->
+                <div class="md:col-span-5">
+                    <a href="#" class="flex items-center gap-2 mb-4">
+                        <div class="w-8 h-8 bg-primary-800 rounded-lg flex items-center justify-center text-primary-400">
+                            <i class="fa-solid fa-tooth text-lg"></i>
+                        </div>
+                        <span class="font-bold text-xl text-white tracking-tight">Easy<span class="text-primary-500">Dental</span></span>
+                    </a>
+                    <p class="mb-4 text-sm text-gray-400 leading-relaxed max-w-sm">
+                        Premium dental care in Kuwait. Top-rated clinic for orthodontics, fittings, and general dentistry.
+                    </p>
+                    <div class="space-y-2 text-sm">
+                        <p class="flex items-start gap-3">
+                            <i class="fa-solid fa-location-dot mt-1 text-primary-500"></i>
+                            <span>Arabian Gulf St, Salmiya,<br>Kuwait (83Q3+8X)</span>
+                        </p>
+                        <p class="flex items-center gap-3">
+                            <i class="fa-solid fa-phone text-primary-500"></i>
+                            <span>+965 2221 0222</span>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="md:col-span-3">
+                    <h3 class="text-white font-bold uppercase tracking-wider text-sm mb-4">Quick Links</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#services" class="hover:text-primary-400 transition-colors">Our Services</a></li>
+                        <li><a href="#why-us" class="hover:text-primary-400 transition-colors">Why Choose Us</a></li>
+                        <li><a href="#reviews" class="hover:text-primary-400 transition-colors">Patient Reviews</a></li>
+                        <li><a href="#booking-form" class="hover:text-primary-400 transition-colors">Book Appointment</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Operating Hours -->
+                <div class="md:col-span-4">
+                    <h3 class="text-white font-bold uppercase tracking-wider text-sm mb-4">Opening Hours</h3>
+                    <ul class="space-y-2 text-sm text-gray-400 bg-gray-800/50 p-4 rounded-xl border border-gray-700/50">
+                        <li class="flex justify-between items-center border-b border-gray-700 pb-2">
+                            <span>Sat - Thu</span> 
+                            <span class="font-medium text-white">10:00 AM - 9:00 PM</span>
+                        </li>
+                        <li class="flex justify-between items-center pt-2">
+                            <span>Friday</span> 
+                            <span class="font-medium text-red-400">Closed</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Copyright & Bottom Bar -->
+            <div class="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-gray-500">
+                <p>&copy; 2026 Easy Dental Clinic. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" aria-label="Instagram" class="hover:text-primary-400 transition-colors"><i class="fa-brands fa-instagram text-xl"></i></a>
+                    <a href="#" aria-label="Facebook" class="hover:text-primary-400 transition-colors"><i class="fa-brands fa-facebook text-xl"></i></a>
+                    <a href="#" aria-label="Twitter" class="hover:text-primary-400 transition-colors"><i class="fa-brands fa-x-twitter text-xl"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Form submission handling to prevent page reload and show success message
+        document.getElementById('lead-form').addEventListener('submit', function(e) {
+            e.preventDefault(); // Prevent default submission
+            
+            // Hide the form with a fade effect
+            const form = this;
+            form.style.opacity = '0';
+            setTimeout(() => {
+                form.style.display = 'none';
+                
+                // Show success message
+                const successMsg = document.getElementById('success-message');
+                successMsg.classList.remove('hidden');
+                setTimeout(() => {
+                    successMsg.style.opacity = '1';
+                }, 50);
+            }, 300);
+        });
+
+        // Helper function to reset form and book another appointment
+        function resetForm() {
+            const form = document.getElementById('lead-form');
+            const successMsg = document.getElementById('success-message');
+            
+            // Hide success message
+            successMsg.style.opacity = '0';
+            setTimeout(() => {
+                successMsg.classList.add('hidden');
+                
+                // Show form again
+                form.reset();
+                form.style.display = 'block';
+                setTimeout(() => {
+                    form.style.opacity = '1';
+                }, 50);
+            }, 300);
+        }
+    </script>
+</body>
+</html>
